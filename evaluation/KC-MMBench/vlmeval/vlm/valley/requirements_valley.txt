@@ -9,7 +9,7 @@ flash_attn
 ftfy==6.2.3
 markdown2==2.5.0
 ninja==1.11.1.1
-nltk==3.9.1
+nltk==3.9.3
 numpy==1.26.4
 omegaconf==2.3.0
 openai==0.28
